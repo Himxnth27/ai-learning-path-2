@@ -1,6 +1,6 @@
 # 🚀 SkillPath AI - The 2026 Student Terminal
 
-[![Live Demo](https://img.shields.io/badge/demo-live-success)](https://github.com/Himxnth27/ai-learning-path-)
+[![Live Demo](https://img.shields.io/badge/demo-live-success)](https://github.com/Himxnth27/ai-learning-path-2)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 SkillPath AI is a premium, GenZ-focused career preparation platform that leverages AI to generate high-demand learning paths, analyze resumes with 2026 industry standards, and provide a practice arena for technical interviews.
@@ -37,7 +37,7 @@ SkillPath AI is a premium, GenZ-focused career preparation platform that leverag
 ## 📁 Project Structure
 
 ```
-learning path 2/
+ai-learning-path-2/
 ├── client/              # Frontend React application
 │   ├── src/
 │   │   ├── components/  # Reusable UI components
@@ -49,6 +49,7 @@ learning path 2/
 │   ├── database/        # Database schema
 │   ├── index.js         # Server entry point
 │   └── package.json
+├── DEPLOYMENT.md        # Deployment guide
 └── README.md
 ```
 
@@ -64,8 +65,8 @@ learning path 2/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Himxnth27/ai-learning-path-.git
-   cd ai-learning-path-
+   git clone https://github.com/Himxnth27/ai-learning-path-2.git
+   cd ai-learning-path-2
    ```
 
 2. **Set up the Backend**
@@ -125,24 +126,11 @@ learning path 2/
 
 ## 🌐 Deployment
 
-### Backend Deployment (Render/Railway)
-
-1. Create a new Web Service
-2. Connect your GitHub repository
-3. Set build command: `cd server && npm install`
-4. Set start command: `cd server && npm start`
-5. Add environment variables from `.env.example`
-6. Deploy!
-
-### Frontend Deployment (Vercel/Netlify)
-
-1. Create a new project
-2. Set root directory to `client`
-3. Build command: `npm run build`
-4. Output directory: `dist`
-5. Deploy!
-
-**Important**: Update API URLs in frontend to point to your deployed backend.
+See [DEPLOYMENT.md](DEPLOYMENT.md) for detailed deployment instructions for:
+- Render (Full-stack)
+- Railway (Backend + Database)
+- Vercel/Netlify (Frontend)
+- PlanetScale (MySQL Database)
 
 ## 📝 Environment Variables
 
@@ -162,7 +150,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📜 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
